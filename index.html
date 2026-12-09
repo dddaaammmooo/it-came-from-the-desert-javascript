@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>It Came From The Desert</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: dark; --ink: #e8dcc0; --dim: #8a8170; --bar: #c8862a; --bg: #000; --fatal-bg: #3a0b0b; --fatal-ink: #ffdcdc; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; background: var(--bg); overflow: hidden; }
+/* the game is the whole page: its canvas, centred, at a whole-number pixel scale */
+.stage { position: fixed; inset: 0; display: grid; place-items: center; background: var(--bg); outline: none; }
+.stage.waiting { cursor: pointer; }
+.controls-line { padding: 4px 10px; text-align: center; color: var(--dim); pointer-events: none;
+  font: 10px/1.4 "Press Start 2P", ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; user-select: none; }
+canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
+.panel { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; padding: 16px; text-align: center; color: var(--ink);
+  font: 10px/1.5 "Press Start 2P", ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.cover-wrap { display: flex; flex-direction: column; align-items: center; }
+.cover { display: block; object-fit: fill; image-rendering: pixelated; }
+.footer { display: flex; flex-direction: column; align-items: center; gap: 8px; width: min(92vw, 960px); }
+.substatus { color: var(--dim); }
+.menu { display: flex; flex-direction: column; align-items: center; gap: 3px; padding-top: 18px; }
+.menu-item { width: min(92vw, 320px); padding: 5px 10px; font: 10px/1.4 "Press Start 2P", ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--ink); background: transparent;
+  cursor: pointer; user-select: none; }
+.menu-item.active { background: #c8862a; color: #000; }
+.menu-item.disabled { color: #554e43; cursor: default; pointer-events: none; }
+.menu-heading { margin-top: 6px; padding: 12px 10px 3px; font: 10px/1.4 "Press Start 2P", ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: .12em; color: #c8862a; user-select: none; }
+.game-bar { position: fixed; left: 50%; top: min(calc(100vh - 42px), calc(50% + var(--canvas-h, 272px) / 2 + 12px)); transform: translateX(-50%);
+  display: flex; gap: 12px; justify-content: center; z-index: 3; }
+.game-bar button, .slot-modal button { font: 10px/1.4 "Press Start 2P", ui-monospace, Menlo, Consolas, monospace;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--ink); background: #14110e;
+  border: 2px solid #5a4c3a; padding: 6px 14px; cursor: pointer; }
+.game-bar button:hover, .slot-modal button:hover { background: #c8862a; color: #000; border-color: #e8dcc0; }
+.game-bar button:disabled, .slot-modal button:disabled { color: #554e43; border-color: #2c261e; cursor: default; background: #0c0a08; }
+.slot-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, .82); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; z-index: 10;
+  font: 10px/1.4 "Press Start 2P", ui-monospace, Menlo, Consolas, monospace; color: var(--ink); text-transform: uppercase; }
+.slot-modal .slot-title { color: #c8862a; margin-bottom: 6px; }
+.slot-modal .slot-list { display: flex; flex-direction: column; gap: 8px; width: min(92vw, 340px); }
+.slot-modal .slot-list button { width: 100%; text-align: left; }
+.slot-modal .slot-cancel { margin-top: 8px; }
+#fatal { position: absolute; left: 0; right: 0; bottom: 0; background: var(--fatal-bg); color: var(--fatal-ink); padding: 8px 12px;
+  font: 13px ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div class="stage waiting" id="screen" tabindex="0" aria-label="It Came From The Desert">
+  <canvas id="cv" width="384" height="272"></canvas>
+  <div class="panel" id="panel">
+    <div class="cover-wrap">
+      <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1UPToUqiiTtaREGEF2d8vAB5PdLjjnk73hcpAMT7_2NdD9OAapCMYVCM&s=10" alt="It Came From The Desert" hidden>
+      <div class="footer">
+        <div id="status">LOADING</div>
+        <div class="substatus" id="substatus"></div>
+        <div class="menu" id="menu" hidden>
+          <div class="menu-item active" data-mode="full">START NEW GAME</div>
+          <div class="menu-item disabled" id="menu-load" data-mode="load">LOAD SAVED GAME</div>
+          <div class="menu-heading">MINIGAMES</div>
+          <div class="menu-item" data-mode="hospital">HOSPITAL ESCAPE</div>
+          <div class="menu-item" data-mode="chicken">CHICKEN</div>
+          <div class="menu-item" data-mode="flight">AIRFIELD (BIPLANE)</div>
+          <div class="menu-item" data-mode="town">TOWN ANT BATTLE</div>
+          <div class="menu-item" data-mode="bigant">GIANT ANT SHOOTOUT</div>
+          <div class="menu-item" data-mode="nightmare">GIANT ANT NIGHTMARE</div>
+          <div class="menu-item" data-mode="knife">KNIFE FIGHT</div>
+          <div class="menu-item" data-mode="fire">FIREFIGHTING</div>
+          <div class="menu-item" data-mode="maze">ANT NEST MAZE</div>
+          <div class="menu-heading">CONTROLS</div>
+          <div class="controls-line">CURSOR KEYS (JOYSTICK)</div>
+          <div class="controls-line">SPACE (FIRE)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="game-bar" id="game-bar" hidden>
+    <button id="btn-save">SAVE GAME</button>
+    <button id="btn-load">LOAD GAME</button>
+    <button id="btn-pause">PAUSE GAME</button>
+  </div>
+  <div class="slot-modal" id="slot-modal" hidden>
+    <div class="slot-title" id="slot-title">SAVE GAME</div>
+    <div class="slot-list" id="slot-list"></div>
+    <button class="slot-cancel" id="slot-cancel">CANCEL</button>
+  </div>
+  <input type="file" id="save-upload" accept=".yaml,.yml,.json,.icftd" hidden>
+  <div id="fatal" hidden></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

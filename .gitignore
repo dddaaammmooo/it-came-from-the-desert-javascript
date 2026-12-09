@@ -1,0 +1,7 @@
+# Game data cut from your own disks: Cinemaware's copyrighted text, pictures and sounds. Never commit or share.
+data/
+assets/
+.cache/
+*.adf
+game.html
+node_modules/

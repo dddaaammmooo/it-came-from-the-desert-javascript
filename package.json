@@ -1,0 +1,17 @@
+{
+  "name": "it-came-from-the-desert-standalone",
+  "private": true,
+  "description": "It Came From The Desert (Cinemaware, Amiga 1989) as a standalone JavaScript port, its data cut from your own disks",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "extract": "node tools/extract.js",
+    "verify": "node tools/verify.js",
+    "start": "node serve.js",
+    "test": "node --test --test-concurrency=4 --test-timeout=900000 \"tests/*.test.js\"",
+    "rawfiles": "node tools/rawfiles.js",
+    "bundle": "node tools/bundle.js"
+  }
+}

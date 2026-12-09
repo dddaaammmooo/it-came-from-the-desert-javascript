@@ -1,0 +1,421 @@
+# Every asset region cut from the user's media. in: program name, disk id or DISK:PATH.
+# kind: gfx picture font sprite tile audio music level map text table other.
+name	in	offset	length	sha256	kind	description
+# Header only until the C source migration: the story strings and level tables inside dshell and every data
+# file on the disks (pictures, scores, samples, desert.dat, phone.dat) become rows here (docs/build.md).
+ending-text-won	dshell	0x9FD6	590	901605b79709cc35ee35da65f784cd7b29811af417889146083e14d85208817c	text	ending narration: the queen is dead (WL_WON)
+ending-text-nest-death	dshell	0xA225	121	9256cfcb98d095d012ed477817846b5afd02a4fce77b2742313b573e10849ee5	text	ending narration: buried in the nest (WL_NEST_DEATH)
+ending-text-town-lost	dshell	0xA29F	298	5c3adb89a792f4c18188d46693b3652644def53c31f5d2dca7897b645131cf3f	text	ending narration: the town is lost (WL_TOWN_LOST)
+game-ant-places-day-00	dshell	0x2E	5	335ac3b42c491d16ee066930f3429221fbe36ac747d553e3c16280595db15436	text	ant war: the places the groups of ants head for on day index 0 (one place number plus one per group, nest last)
+game-ant-places-day-01	dshell	0x34	6	fca9760d0cc5078276745d2bdb463c4dcdf8053335e363801426dc8c0030fec5	text	ant war: the places the groups of ants head for on day index 1 (one place number plus one per group, nest last)
+game-ant-places-day-02	dshell	0x3B	7	b9f0a2be41aa466c9f1706e0516d9e7deb160323f505c7e82834c9c5ce9e873f	text	ant war: the places the groups of ants head for on day index 2 (one place number plus one per group, nest last)
+game-ant-places-day-03	dshell	0x43	7	1273e7764aaed7835561aa21ce3f61e62841e656d77589ea03c5e2b7f11e3d86	text	ant war: the places the groups of ants head for on day index 3 (one place number plus one per group, nest last)
+game-ant-places-day-04	dshell	0x4B	2	0473cd25797cf73bdd04c61a733fee4d140cf0ee55946de17cb2b265597a4010	text	ant war: the places the groups of ants head for on day index 4 (one place number plus one per group, nest last)
+game-ant-places-day-05	dshell	0x4E	6	c4ff6e41970e9173ebdf14c1d75ad10d46e156423dcb3def3df2646e0a13b5cc	text	ant war: the places the groups of ants head for on day index 5 (one place number plus one per group, nest last)
+game-ant-places-day-06	dshell	0x55	6	fd694ff669e82eb25e5eff48af77e038d8ede215f60b4eab20b464bf3871ffb6	text	ant war: the places the groups of ants head for on day index 6 (one place number plus one per group, nest last)
+game-ant-places-day-09	dshell	0x5E	4	55d220f3945691d136c46ef7422cabce406326fae756137b0394b74b495cb538	text	ant war: the places the groups of ants head for on day index 9 (one place number plus one per group, nest last)
+game-ant-places-day-10	dshell	0x63	3	6970066ba47a5942ba36784ed2647ed57cc90c475f1511dec567c5b9bf23087b	text	ant war: the places the groups of ants head for on day index 10 (one place number plus one per group, nest last)
+game-ant-places-day-11	dshell	0x67	2	ac9e61d54eb6967e212c06aab15408292f8558c48f06f9d705150063c68753b0	text	ant war: the places the groups of ants head for on day index 11 (one place number plus one per group, nest last)
+game-ant-places-day-12	dshell	0x6A	3	506eca50c929913fecf20b2f40eb3b97482367ac903714fdd82024d3ec549f0d	text	ant war: the places the groups of ants head for on day index 12 (one place number plus one per group, nest last)
+game-ant-places-day-13	dshell	0x6E	4	a4068a6de11e8584e864fd27f5f094e9335783f80743cdaed765ea68227cf2e8	text	ant war: the places the groups of ants head for on day index 13 (one place number plus one per group, nest last)
+game-ant-places-day-14	dshell	0x73	3	1d70ae8425c52872a1163213564e90109dd3b8018a7ba478a7340bdb7e4e27bb	text	ant war: the places the groups of ants head for on day index 14 (one place number plus one per group, nest last)
+game-ant-sides-day-00	dshell	0xC2	5	94f2136a112314f9d6f3cea888e10264a0d6c84c00be132b18e7975d93d720d9	text	ant war: the map side each group of ants comes from on day index 0 (one letter per group)
+game-ant-sides-day-01	dshell	0xC8	6	78ebc6c1a63c1df88f314ca65c836a65a95c32d8f24bd9b55e787ffbd43280b5	text	ant war: the map side each group of ants comes from on day index 1 (one letter per group)
+game-ant-sides-day-02	dshell	0xCF	7	612710c9ceb9d86cc7d175d9b6e3a2712de9bbdac662e0c81a1ab06ee57f0fdc	text	ant war: the map side each group of ants comes from on day index 2 (one letter per group)
+game-ant-sides-day-03	dshell	0xD7	7	f85bd3fab418cd7562691f46a27a43e81d4b7562988bd3e72d6bdc65c8dd6c3a	text	ant war: the map side each group of ants comes from on day index 3 (one letter per group)
+game-ant-sides-day-04	dshell	0xDF	2	38318c00d873bcdbf1dd521e4c68bcf16945d7e63a97f0f9d92b1c9fcbb2338e	text	ant war: the map side each group of ants comes from on day index 4 (one letter per group)
+game-ant-sides-day-05	dshell	0xE2	6	a405270d8cd7a15c25394a1377de79b4f194cf85eeb7537c3abb3bf1cf9ddd7a	text	ant war: the map side each group of ants comes from on day index 5 (one letter per group)
+game-ant-sides-day-06	dshell	0xE9	6	1e465fce3d7fce0ecb05aa7832d2ca55b03a8c4abde41b6ac51bf44e63419aef	text	ant war: the map side each group of ants comes from on day index 6 (one letter per group)
+game-ant-sides-day-09	dshell	0xF2	4	37413dac929b9cb967750720363e177deb1537f5e766fcf324b4fd40b5296bef	text	ant war: the map side each group of ants comes from on day index 9 (one letter per group)
+game-ant-sides-day-10	dshell	0xF7	3	ce25184d3ab20e8eebf5d73d3fbd035e3dd79c97ee2e2429ef170e8655234e3d	text	ant war: the map side each group of ants comes from on day index 10 (one letter per group)
+game-ant-sides-day-11	dshell	0xFB	2	613c0e36acaa2ffad731fc0824c05107a8ce587122f5a2e08295c7f760fc05f7	text	ant war: the map side each group of ants comes from on day index 11 (one letter per group)
+game-ant-sides-day-12	dshell	0xFE	3	d413f41550c393edb10f12acc76dcc7290b9e6e03d51236c2623302434269b4d	text	ant war: the map side each group of ants comes from on day index 12 (one letter per group)
+game-ant-sides-day-13	dshell	0x102	4	105e0c26ab446291cf85bb1c4c033952a6b62c1d0e9e297356870a5f0e120aa9	text	ant war: the map side each group of ants comes from on day index 13 (one letter per group)
+game-ant-sides-day-14	dshell	0x107	3	97263a03cd5282ff15955c813495d2f47e133074816b446db2896c9bca4addde	text	ant war: the map side each group of ants comes from on day index 14 (one letter per group)
+game-phone-places	dshell	0x21EA7	7	76ae4bb53e487f5b2fb7252a69f2ed1e0ce68cecde392b9260b55f7ad675c868	table	phone book: the place number each phone book entry rings, ended by -1
+game-place-outdoors	dshell	0x21EB4	42	80172f04732eedd790818c634aadf33df4ea9ab73a63b20e12d04c1c9b137ca0	level	per place: 1 when the place is out of doors, 0 inside (palette dimming at night), three spare entries
+phone-call-yourself	dshell	0x698D	65	7f8e1be795bfb76ab9316138629eb7d80e09fbf32771a61a6ee4cc7c0d255170	text	the operator line of a call to the number of the place the hero is at, shown when he dials it in the phone book
+phone-not-in	dshell	0x69CF	40	6418551fcd56a8536363eba975af1578502aca9be97f8c51d066f0011b2a6db2	text	the operator line of a call that no phone.dat conversation answers at this hour
+maze-exit-y	dshell	0x231CA	12	25cde8c83c143771ec617aff57afd673546517f324ce7c4a9418048d7607f77d	map	nest maze exit holes, y in map pixels, one per maze file
+maze-exit-x	dshell	0x231BE	12	f8666e7d30653ae6e89b1bcceb615bc16a2ca08a79cfa3c8d59c60c046f3ad15	map	nest maze exit holes, x in map pixels, one per maze file
+maze-entry-y	dshell	0x231B2	12	6d3d53d10bb7fd1549680b2b1cb0c6c30b452ff777e0c1b5d3401575931e61a9	map	nest maze hero start points, y in map pixels, one per maze file
+maze-entry-x	dshell	0x231A6	12	f24577142329fc8603acac5e0044867bce96066e7b41f0d9f76bc90e8d13260b	map	nest maze hero start points, x in map pixels, one per maze file
+car-chicken-intro-1	dshell	0x1CAB2	161	c9105770a867567fc87f01515a90d084ca6ae279853ba3038827c228091aa36d	text	chicken game story shown before each run, first part: the rival gang's cars overtake the truck
+car-chicken-intro-2	dshell	0x1CB54	128	8b948711382b3cf2547f461eb35e0d87397bf633967138298d7e06668ea09d2f	text	chicken game story shown before each run, second part: the gang is turning round to come back
+car-ice-swerved	dshell	0x1CDE4	168	f30f35d33fd5ddf8b5835b2bff6f5e80a74c8d755655297cdd8b80f4f6a3d58f	text	chicken game result: Ice swerved first and calls the hero to the drive-in showdown
+car-player-swerved	dshell	0x1CE8D	225	89979a1cf3c5be3470c126131a77a2549b752183b840eb7e49b92761c32c391e	text	chicken game result: the hero swerved first and the gang mocks him on the way to the drive-in
+outcome-nest-entry	dshell	0x17556	174	05b3985f6cb24206b1c59f78ecb5a88f13c609816048af46d928625c2ed89848	text	war game outcome: the hero drops into the ant nest and must find the queen
+outcome-crash-at-airfield	dshell	0x17605	117	d344e7b3bd9b184ad5664b932f0bfa61ae17886d3978f0006eac58b08fa6af89	text	flight outcome: crash on take-off at the airfield, Louie will repair the plane
+outcome-sunstroke	dshell	0x1767B	105	97c034f557e537901a1ee7dc38d9ec5129830acb50f0fed751b90c39b8b7067a	text	war game outcome: stranded on foot in the sun, taken to hospital
+outcome-good-landing	dshell	0x176E5	71	40412845184d75e40068339f67fe3d28753e1297e74d180cceb9086283e0fb54	text	flight outcome: safe landing back at the airfield
+outcome-recording	dshell	0x1772D	105	e9360d73c5117b7017569b2a3be57025405167c48e978eb451a76f9458de6d18	text	flight outcome: the ants' sound was recorded during the flight
+outcome-desert-landing	dshell	0x17797	144	5828aa2330da12943e71f78dcf760d86fc6be11a944c0737442c2bfcb5c1964b	text	flight outcome: landed out in the desert, walking back to town
+outcome-all-ants-dead	dshell	0x17828	83	3b6f5fa93f9f2fb7509b403dacf3049cd5d6980fa2348336d44f31a3de219f2c	text	war game outcome: every ant in the battle killed
+outcome-ants-retreat	dshell	0x1787C	71	099b284e0216348dbbcf33c9b093d2a795c4ef22a319ddd477015807c135d930	text	war game outcome: the ant column retreats
+outcome-fluid	dshell	0x178C4	90	07bcc66e5a477f94b4d03d189e68008f2ce64e142965c1688139177ee13e8ad8	text	war game outcome: the hero collects ant fluid as evidence for Dr. Wells
+outcome-ant-piece	dshell	0x1791F	86	92628eea0096587ce67e92e37e79e9a6219d8431b2359b338cf1ad504ccd1d77	text	war game outcome: the hero collects an ant piece as evidence for Dr. Wells
+outcome-shelled	dshell	0x17976	82	aa244bdffce1c9b43357ae374687c731f850f11def6ac6142cb4de6f64007463	text	war game outcome: on foot, hit by a shell, taken to hospital
+outcome-tank-destroyed	dshell	0x179C9	88	4b9cd3f63e6bcabe71b66eda956cc657974d88ec46d12b112bdb439fdc82c193	text	war game outcome: the hero's tank destroyed, taken to hospital
+hosp-caught	dshell	0x18317	119	1b9f669173bf102f0e87945911b902896cf2292f96b683373f49b73089b07887	text	narration shown in a text box when the hospital staff catch Greg during the escape
+clock-pm	dshell	0x54EA	4	36e11c186286bdb79b775600e996cb62ffefb8c4762064184066c3216f8359ca	text	afternoon suffix of the game clock in the date line
+clock-am	dshell	0x54EF	4	7b455f2dd791ffcc1278aad6c2bef40d274f5fd933d3adc68f72c11051187154	text	morning suffix of the game clock in the date line
+clock-date	dshell	0x5626	28	b99d23d0f307060f1de68e2593fec5d539095f588bb8bb2cbed0154dc39b0008	text	format of the date and time line (month, day, year, hour, minute, suffix) under the map and sleep screens
+clock-paused	dshell	0x5792	49	b77a3035145e8d7ee9c947c43584790ab980c3f755fb224b25cfeb61d135afdb	text	message printed across the screen while the game is paused
+sleep-prompt	dshell	0x8F68	19	d8cef121f89065adff535db9b7e7a6a5223da7aeafca710df0d9c62c7d75a8b6	text	format of the sleep screen prompt that asks how many hours to sleep
+sleep-woke-long	dshell	0x8FBC	61	1e25ae78d90e17c722e16be977fbf511c691cad2038b962b44e2a8dd1faa2fb8	text	thought narrated on waking after a long sleep
+sleep-woke-short	dshell	0x8FFA	77	bc64921d4d2e65d1fb9f83a5738b829b64ef2285e890f29802318115eb834dc3	text	thought narrated on waking after a short nap
+wio-screen-map	dshell	0x23CC8	3600	4354b610425718eb2acb5642826c0bf3b4fc2bfbf3bf99329b2514bc75bb2e30	map	war-game desert map: one screen type per 320x200 screen, 60 by 60 screens, read by the scroller and InitScreenMap
+wait1-prompt	wait1	0x48	59	5d299e1dd92b24d0386ea5c5c1af3a502285a99e6e4f18bfef8be2269c8a75b2	text	install prompt asking for the second game disk and ENTER, shown in the CLI between copying disks 1 and 2
+wait2-prompt	wait2	0x48	59	e0fc3570d5c5fef96b94f9a62e2bd4838ec980221321fd8de76b2f90eed65bba	text	install prompt asking for the third game disk and ENTER, shown in the CLI between copying disks 2 and 3
+execute-wrong-card	execute	0x48	123	80292330669d6f04cae05a416df6ca898ece812e04f370723c24e403356cc211	text	notice that the reference card's hard-disk instructions are wrong, printed in the CLI before the corrected command
+execute-type-command	execute	0xC4	33	802ee1cb65aea4ce9c0db99f250a6fd480675d3bf71574d6dea4fae1233ba362	text	the corrected install command line for the user to type, printed after the notice
+gethd-mount-first	gethd	0x80	68	60718b7d30b58d21e28f81098fcda63ff4d84f65c9512d047ba40beaabef1fd0	text	install advice to have the hard disk mounted first, the first line gethd prints
+gethd-ask-device	gethd	0xC5	69	b465aaf375967624b2788562a6ebb68f486a2d2536a7520f5e3dfab2ae7cdcf4	text	install question asking for the hard drive's device name with examples, second printed line
+gethd-prompt	gethd	0x10B	41	f6426ed4394eb21e6c12f10ac2b43f96c6d3df81e94f1f46e6171ae47f114e33	text	tail of the install question and the input arrow, printed just before the drive name is read
+ramdisk-enough-ram	ramdisk	0xBE	59	df4a9f9de561d217e2e62748b543186bb1ec714619fbf4d3964ef69ea479aca8	text	first line of the RAM disk offer, saying the machine has room for one
+ramdisk-slower-load	ramdisk	0xFA	61	7f48c619c5505fb0f59c1be519544789cb8444c39313bcc948db2ae0b3594d66	text	second line of the RAM disk offer, the cost (longer loading)
+ramdisk-faster-run	ramdisk	0x138	48	5889e97840eace0c05c4264efcfb92d71681713dd2068ebe06aeb9629d03a226	text	third line of the RAM disk offer, the benefit (faster play)
+ramdisk-question	ramdisk	0x169	61	99c033468beed5b2d46bb1729ed419dbe6adf2fda9013a097c2c5406dc70066e	text	the RAM disk yes/no question, first half
+ramdisk-prompt	ramdisk	0x1A7	44	131605d76ce4aa28384854853ae3da7d98121aed5f79761760f4c3e3d7c1a2f0	text	the RAM disk yes/no question, second half ending in the input prompt
+sethd-ask-device	sethd	0xB0	94	deb86102b9e37be0ce5f75833153d6de9aa834a261d7b25554103c11059ffe56	text	prompt asking which hard drive holds the installed game, repeated until the name can be locked
+sethd-found	sethd	0x126	24	b3f7df6c01feff54f785429644aebd529f0d8c4c6b83ad1bbee49e9752b02c96	text	confirmation printed after the HDISK assign has run
+sethd-not-found	sethd	0x13F	39	2e7690b1191f2ad1bd9299b45f98f3aea7ccae4a5f54e77d6d70780d61e8b1b9	text	error printed when the assign command could not be started
+rbar-out-of-gas	dshell	0x16924	69	179f6ba861f58c20665b4b48dd5dbcf30cb76a914ecb75f6588fd8406f684eb9	text	the hero's narration when the plane's fuel runs out in the flying war game, shown once in the text box
+bigant-dream-start	dshell	0x7D8E	36	7918384659b59792d99b4bae413f7b5344fbb1ddbb3ab1606ea4543ec160f410	text	the hero's thought at the start of the nightmare version of the giant ant scene, shown in the text window
+bigant-dream-end	dshell	0x7DBF	49	31634e644ef919959df7b6232d7b06e98803f3382b003e98a7168508fb7c68e5	text	the hero's thought on waking at the end of the nightmare version of the giant ant scene
+bigant-gun-dry-charge	dshell	0x88D2	47	4bf6d4759e2cfd0f4f324c50656a0dee8cb6e439fa83dc0bb15bb72d2e56bc37	text	the hero's remark when the pistol runs out of rounds while the giant ant charges
+bigant-gun-empty	dshell	0x8902	131	978f2f1ed06f31a217c4c12a8f3fb9f5c3bb15fc1491da5675e2533e13c1ea05	text	the hero's remark when the pistol runs out of rounds during the giant ant encounter, before any charge
+bigant-loc-site	dshell	0x22D8A	39	fcc2aca0d27d8205968abdda636e315c689e1ae8725e45064c44b54a007165b4	level	the giant ant scene's site (scenery set index) for each map location, one byte per location in map-location order
+bigant-ground-y	dshell	0x227AA	30	d5879da8b726605fdd151a82419c1b1324433185b3ff5c6ef32324679aadf709	level	the screen row of the ground line the giant ant walks on at each of the 15 scenery sites, one word per site
+bigant-scenery-y	dshell	0x226D8	210	30dd4c7e798bb7f4124fe34bc1fdea22630b915e2743f485e366da9213df0848	level	screen y of each of the 7 foreground scenery pieces at each of the 15 giant ant sites, 7 rows of 15 words
+bigant-scenery-x	dshell	0x22606	210	a06dc4e821e29c241a64c406ea6b9f35dc16ac6314c9959450e9abc36922bb81	level	screen x of each of the 7 foreground scenery pieces at each of the 15 giant ant sites, 7 rows of 15 words, 0 where a site lacks the piece
+locmenu-nobody-around	dshell	0x1F0E	22	07c02570dc9e15c9202a9c111aa8c49598456157f28d06b8fdcf9d1994339ff3	text	location message when no scene plays there (first of four, NobodyHere)
+locmenu-nothing-happening	dshell	0x1F25	25	fc6e31c55d630c9c5c29959e675418970276073eccb86ad9a9ffa653d549fabc	text	location message when no scene plays there (second of four, NobodyHere)
+locmenu-no-one-home	dshell	0x1F3F	14	2b144faf3e3c9eb9213f9370852e17bc5757b3606215d4798059c09778259e62	text	location message when no scene plays there (third of four, NobodyHere)
+locmenu-everyone-out	dshell	0x1F4E	29	d77c41c0eb120cbf26687d8a223ce61109878f85607e918bd9143125ee6e70d9	text	location message when no scene plays there (fourth of four, NobodyHere)
+locmenu-look-north	dshell	0x246E	10	6fd66275fe3a1995506c9fd5b04cc75de5c2650087441d39f8049db81a1786a1	text	look menu choice: face north in the town centre
+locmenu-look-south	dshell	0x2479	10	91ab78e2ca952004fb935963fad057a49a4fa85ef8c5652df77a6aa80f469ae4	text	look menu choice: face south in the town centre
+locmenu-look-west	dshell	0x2484	9	68b70c30bf775b823313efbc645d3c467e4a5795768beaeeb22095b287ef722f	text	look menu choice: face west in the town centre
+locmenu-look-east	dshell	0x248E	9	b34d2db36a2b031a5906e568ec038459deca71d23b2ce4c66915dadaad1039d2	text	look menu choice: face east in the town centre
+locmenu-look-map	dshell	0x2498	9	5c4c3ae37677d8acabdc9d1568f916e26f451220446e5389a06622d62a1a6c3d	text	look menu choice: leave the town centre for the town map
+locmenu-item-sleep	dshell	0x2B36	5	d466bcf52eb6921b1e747e51bf2cc1441926455ba146ecc477bed1574e44f9c0	text	menu choice added at Home Base: go to sleep
+locmenu-item-sitmap	dshell	0x2B3C	13	f15e17c3552424824c7865ecd8a163c4b1a50a8dabd84de88dd87776b5234e45	text	menu choice added at the Police once the ant war is on: show the war map
+locmenu-item-gomap	dshell	0x2B4A	9	5c4c3ae37677d8acabdc9d1568f916e26f451220446e5389a06622d62a1a6c3d	text	location menu choice: leave for the town map
+locmenu-item-call	dshell	0x2B54	11	a5990a0867502f1b5be373cc9bbaccec5dbc0a0eba12719bd3861afd779c124c	text	location menu choice: use the telephone
+locmenu-item-door	dshell	0x2B60	15	93adecdec4670bf0927f87c5d0368eda24b239e491bac5f3924b0b026661e51d	text	location menu choice that blinks when someone knocks: open the front door
+locmenu-item-knife-fight	dshell	0x2B70	5	1ef142c8213e887dc6812fe3147cfeada300cc161799af8d62bf1e165b1a4a6c	text	location menu choice that starts the knife duel
+locmenu-item-escape	dshell	0x2B76	15	f95f63fde35179ea860328784b97b1e6ed43982d31cc479d3242ad71d6b7e3e7	text	hospital menu choice that starts the escape sub-game
+locmenu-item-flight	dshell	0x2B86	13	affe27ebc0ee2bac30cc6bd4652809d1c424c1ab643f6c6aee01610b3cf34a5f	text	location menu choice that starts the flight sub-game
+locmenu-item-fire	dshell	0x2B94	9	d22bf0decf7a49dfad13b8a4efc2aaffd671fc1d54815a763ddfad7e96634663	text	location menu choice that starts the fire game (put out a burning building)
+locmenu-item-bigant-fight	dshell	0x2B9E	5	1ef142c8213e887dc6812fe3147cfeada300cc161799af8d62bf1e165b1a4a6c	text	location menu choice that starts the battle with the giant ant
+evidence-show-new	dshell	0x9304	17	4519396b8ad5979fa4bc108f1c14b70474ff1c1efde0e9a84be5fe4fc0d83920	text	Dr Wells's lab menu: the extra item that asks him to look at newly handed-in evidence
+evidence-ant-info	dshell	0x9316	14	19fbb70dd988aec36425294d7c3c9492f532ac6b84eb00599d08c07c9c7aa0b9	text	Dr Wells's lab menu: the extra item that asks him for one more talk about the ants
+evidence-more-evidence	dshell	0x962A	44	ff2edeeb570108c54a342b7b6748063492aaa4e8f767ccfc54dec3635225bdfd	text	Dr Wells's linking line between two findings, in his speech balloon
+wsave-yes	dshell	0x102BE	3	f9171164593756e56fb197327b529a4955590566560dbe62d586bff41be9d297	text	requester choice: the affirmative answer word, under the load and save requesters
+wsave-no	dshell	0x102C2	2	23794d91c53ae875c8e247d72561e35d9d06ee07c70c9e0dbcc977a6d161504a	text	requester choice: the negative answer word, under the load and save requesters
+wsave-load-line1	dshell	0x103C0	44	36f6e5fe3840c875dc3b9bd10093f110b2ad34a1e667ac374d3c23bf3ebd4caa	text	load requester after the title, line 1: the town greets the returning player
+wsave-load-line2	dshell	0x103ED	47	dcf420179063724146dd7c8ee539721e589098c882887360499f43de039e6a9e	text	load requester, line 2: how to load the saved game
+wsave-load-line3	dshell	0x1041D	45	799d14ee06eccf1f15a2cc244456871dd02a70f5a8e4f2ef2100365278fefa61	text	load requester, line 3: how to start a new game instead
+wsave-save-line1	dshell	0x10560	39	35729bf3a92c65b0d290dc37cfae57b4b5f57dad0afa2f325257110753fd407c	text	save requester from the town map, line 1: first half of the joking question
+wsave-save-line2	dshell	0x10588	47	eb28659db2bb4170c02e43e646a3ff23696118b8a594d8d2c127f3c988525b3d	text	save requester, line 2: second half of the question and how to save
+wsave-save-line3	dshell	0x105B8	48	c699d5a844e56acb403678634d9e8bdfac14d4afebf60406df35d7b121b3cce6	text	save requester, line 3: how to back out of saving
+wsave-bulletin	dshell	0x105F0	82	3edc0da51071fcb4164f8c24db921739b0012e92b8562dc901786c7b3b73a3c0	text	last-day radio bulletin printed at the bottom of the town map: the ants attack downtown
+nest-bigmap-data	dshell	0x24E66	160	d2c1cb9e67013dc9300d478eba95e277828d8d3a9cbca51803201ad55c428c36	map	map positions (x, y in war-game map pixels) of the 40 story locations on the big desert map, indexed by location number
+hospmap-fl2-furn-y	dshell	0x260D0	40	2491b2a960aa1cd6d4e10cd21c3b2bf52ff65f38c9d05214a6d76006c6be92b9	map	Hospital floor 2: y position in pixels of each piece of furniture
+hospmap-staff-kinds	dshell	0x2613C	24	923c5c42129a2c38753c10e53d9a2affbf4edbf37f2f2103225987b6c4a18411	level	Hospital: kind of each of the twelve staff (doctor or orderly) at the start of a floor
+hospmap-wheel-spot-y	dshell	0x26134	8	691a6f9ad31403e4c7c19ae4c60af1c9de3e58a7d748a29233b9fc39e54c34af	map	Hospital: y in pixels of the places the wheelchair may start
+hospmap-wheel-spot-x	dshell	0x2612C	8	4aa449228335d63e65856f6acac1cb606987075b7be0ef4f5944a987659e3031	map	Hospital: x in pixels of the places the wheelchair may start
+hospmap-furn-count	dshell	0x2610A	6	ef3b25506784447a1635ac6e6753ee4ce28b4d5652994513971eb11d8845bb25	level	Hospital: number of pieces of furniture on each floor
+hospmap-door-count	dshell	0x26104	6	d729a791d3f2b0eb1e6efbcf06465986b5ec836f0a526b82318dcc155cd7ffe6	level	Hospital: number of doors on each floor
+hospmap-room-count	dshell	0x260FE	6	446a70bfc98c1000d43f2bc7c176adc77d22f35af9ead75b9f6f7bfc739d1b9f	level	Hospital: number of rooms on each floor
+hospmap-inter-count	dshell	0x260F8	6	e7a7fc67c96a8966c3deea03615c19d59deb7acbbb0cf23a32d9962bacd449e2	level	Hospital: number of corridor intersections on each floor
+hospmap-fl2-furn-x	dshell	0x260A8	40	4af6e445923319396c40e0cb38d65b159b07717b33a67aeb3da14ae7d0c321d2	map	Hospital floor 2: x position in pixels of each piece of furniture
+hospmap-fl2-furn-kind	dshell	0x26080	40	6d5a73f070df7812e1507fbda661786e1f893d2d95365914840ed2f66bf8981d	map	Hospital floor 2: kind of each piece of furniture (beds, hiding places)
+hospmap-fl2-door-y	dshell	0x26052	46	18a505f010babe978f4db54476c8f142935c0cc0be1b65c997425b211d650bf4	map	Hospital floor 2: y position in pixels of each door
+hospmap-fl2-door-x	dshell	0x26024	46	bb74429014f1945867f95b504f4523a8b035cd7dc84064dc6eba954c2522b8d8	map	Hospital floor 2: x position in pixels of each door
+hospmap-fl2-door-kind	dshell	0x25FF6	46	d23ebf091799f0ce9f5f676f4e3938e4904fe8314cc69807a63dc53ded9a1dbc	map	Hospital floor 2: kind (size and shape) of each door
+hospmap-fl2-path-wait	dshell	0x25DCE	552	613263d4ae827b32a6096efaf2b51ffa21b35939b8323c351d1eeb924b7bc324	map	Hospital floor 2: frames staff wait at each point of the duty round in each room
+hospmap-fl2-path-y	dshell	0x25BA6	552	6a3cc5aafb1711c29dae3971ad9d8224b57a6a2e1a68309363937cbd4192ca6e	map	Hospital floor 2: y in pixels of each point of the staff duty round in each room
+hospmap-fl2-path-x	dshell	0x2597E	552	58c511df24e0dbf12b92a720a7668279d25b27e650533cc0a2e28396b7fd9e73	map	Hospital floor 2: x in pixels of each point of the staff duty round in each room
+hospmap-fl2-room-door	dshell	0x25950	46	bfbbb4c754068a55b9fdbc657a259784001b474cec404eb589c3cdac284154b3	map	Hospital floor 2: corridor tile in front of each room door (row*16+column, 0 none)
+hospmap-fl2-room-bottom	dshell	0x25922	46	8e4996b57e1293ff29fe1464d9a9b192b47c96041e9420e9c89489b95c5900a0	map	Hospital floor 2: bottom edge in pixels of each room
+hospmap-fl2-room-right	dshell	0x258F4	46	f598a83f87be6692bd5f63c5521d69720043621c10851e44c0ab87d552e73224	map	Hospital floor 2: right edge in pixels of each room
+hospmap-fl2-room-top	dshell	0x258C6	46	e4d5ba6e3966ac4e71f4db23f8278308d7211a0e761277ffc28517915edb153b	map	Hospital floor 2: top edge in pixels of each room
+hospmap-fl2-room-left	dshell	0x25898	46	2d4db19defa66e13e8e4fa755812f15b74bff1ca7efe33a6acc9491961a6a2be	map	Hospital floor 2: left edge in pixels of each room
+hospmap-fl2-inter-links	dshell	0x25856	66	0d9f43a2dc780941a41600c1f254428db9889121aa45ccf6bdcbeaa32287c977	map	Hospital floor 2: for each intersection, the three intersections staff may walk on to
+hospmap-fl2-inter-y	dshell	0x25840	22	743d9c06699f9ec0a708f391ac25a1c2a1ca0c10f47423830533545f067ab10a	map	Hospital floor 2: row (40-pixel cells) of each corridor intersection
+hospmap-fl2-inter-x	dshell	0x2582A	22	83f8304afb4e5f2c911c1e373ac1e2144db8e8cf9f5745f6abc75ff493158068	map	Hospital floor 2: column (48-pixel cells) of each corridor intersection
+hospmap-fl1-furn-y	dshell	0x257FE	44	0a0290c76d3762b522e4b8ef28b46afae423a595dae16f22b3f1cc58b3147555	map	Hospital floor 1: y position in pixels of each piece of furniture
+hospmap-fl1-furn-x	dshell	0x257D2	44	cc1e7caa8878cb4878778c9190c7f9c3b209ca0ec3498bbdae4c5bd2b1483049	map	Hospital floor 1: x position in pixels of each piece of furniture
+hospmap-fl1-furn-kind	dshell	0x257A6	44	61f2d0348da99ca62da7e407a96b9197fa7cff5ff01c71d312a389429492d9d6	map	Hospital floor 1: kind of each piece of furniture (beds, hiding places)
+hospmap-fl1-door-y	dshell	0x2577A	44	9dce8e4d8a7ee987952bde166c541115f43bda7a60fd9a99180ba5eee3df799b	map	Hospital floor 1: y position in pixels of each door
+hospmap-fl1-door-x	dshell	0x2574E	44	d8dca296d4ae1ef334f57a883d617f3145647e365d0af4b90805a00fc2b5c926	map	Hospital floor 1: x position in pixels of each door
+hospmap-fl1-door-kind	dshell	0x25722	44	27c68ff8cd3fbdf195e458de876d2688db9f661c637f3232fce38c9acd3e4146	map	Hospital floor 1: kind (size and shape) of each door
+hospmap-fl1-path-wait	dshell	0x2552A	504	6df4ad72cf368b191e4def8b44af332bdfc5c8b2931736de29f0ab94747d12ff	map	Hospital floor 1: frames staff wait at each point of the duty round in each room
+hospmap-fl1-path-y	dshell	0x25332	504	a571e1b6115108ddb8f5d6d06cd4986a0a7c4d734e5a1c382ff886a7750f9d40	map	Hospital floor 1: y in pixels of each point of the staff duty round in each room
+hospmap-fl1-path-x	dshell	0x2513A	504	0c4b4f9799d2e79d074a4e966e1410e3a99fdcfae4688731b3c1cae2adff372a	map	Hospital floor 1: x in pixels of each point of the staff duty round in each room
+hospmap-fl1-room-door	dshell	0x25110	42	a9443477d8835db82b7a7afe3f7cd2b6eba879292864a65f36175480710915da	map	Hospital floor 1: corridor tile in front of each room door (row*16+column, 0 none)
+hospmap-fl1-room-bottom	dshell	0x250E6	42	a200a8d1b936a1e8250ebb2dbe38edc5453b2d5269d1a13ec8a3208e7ebecbab	map	Hospital floor 1: bottom edge in pixels of each room
+hospmap-fl1-room-right	dshell	0x250BC	42	6813f35d1aa7bd35ad5ece28475d5e53d719f0a513d5aa0441a7cb42e0bf4693	map	Hospital floor 1: right edge in pixels of each room
+hospmap-fl1-room-top	dshell	0x25092	42	594cdabd38c31c56aec35b273d1ee29c6c5628d269f87c6e15b6f4a9ede40c36	map	Hospital floor 1: top edge in pixels of each room
+hospmap-fl1-room-left	dshell	0x25068	42	cb7cd156d5f25c1554b5c090ee6818e2006f156ef74be49ce2f3509044cc8813	map	Hospital floor 1: left edge in pixels of each room
+hospmap-fl1-inter-links	dshell	0x25020	72	975324974e01760856910c24cec309bcdb0a494f3f0ae4715d95ae427ff5b42b	map	Hospital floor 1: for each intersection, the three intersections staff may walk on to
+hospmap-fl1-inter-y	dshell	0x25008	24	226d60a03cc9a7c36fb74bbd3f8efb0dbb7bf139a5b8f16af2cce3e81b0d5970	map	Hospital floor 1: row (40-pixel cells) of each corridor intersection
+hospmap-fl1-inter-x	dshell	0x24FF0	24	9aed8953d3561f962985e40b7a15ae74c2e4f7d21c8e05eca9eef0a719074fd8	map	Hospital floor 1: column (48-pixel cells) of each corridor intersection
+hospmap-floor-border-tile	dshell	0x26270	6	dc65a3c59dcb0c1330ceb2226c75362afb5fb3fea606368197767995cf3a1819	map	Hospital: tile number drawn around the edge of each floor's map
+wgamer-paused-1	dshell	0x1072C	23	1bce8c3fac6589c9a9a50edd3a3b66aa5464e33c361ecb54deb8ffd7b4f574ac	text	pause box of the tile games (war game, maze, hospital), first line
+wgamer-paused-2	dshell	0x10744	24	a63705cf24f0cae22ddea6dae0c001b7bfcb777162cc24fa3a18c796caee561e	text	pause box of the tile games (war game, maze, hospital), second line
+map-no-entry-ore-plant	dshell	0x35A6	52	951bdfb47ebd0dafd54e14d9705028395a268b4aa6c26074b6909b4f137f4792	text	refusal shown on the map when the player picks a place reachable only from the ore plant
+map-no-entry-visiting	dshell	0x35DB	30	227865cb9183904bf7ff8ada9acb98c24d8e3370fddbf18ad45aeb15a66bb82c	text	refusal shown on the map when the player picks a place that takes no visitors
+map-army-counts	dshell	0x3916	19	973612f69e13da850527eafc1fe139cc90315d13da61832731b49a6a0c8ff9ad	text	deployment box line: count of each unit kind posted at the location (printf format)
+map-eta	dshell	0x392A	14	d4dfc0d213f9ec57c9c17e2116e4e6b9f2ebab5d96dc5cc7a882583f1c2c99d8	text	location box line: travel time to the location (printf format)
+map-destroyed	dshell	0x4159	29	2a6b88a1b355ec4f50a8618b31ed1fa5fd66df21e4ddd72b7ac4c9901deb38fd	text	message on arrival at a location the ants have destroyed (printf format, location name)
+map-pm	dshell	0x4177	4	36e11c186286bdb79b775600e996cb62ffefb8c4762064184066c3216f8359ca	text	afternoon suffix of the opening hour in the closed message
+map-am	dshell	0x417C	4	7b455f2dd791ffcc1278aad6c2bef40d274f5fd933d3adc68f72c11051187154	text	morning suffix of the opening hour in the closed message
+map-closed	dshell	0x4181	52	5b4431a29d32d2fb4a2a0b5d811fb2492d7f2744160cc6d17e6940e109608776	text	message on arrival at a closed location, with its opening hour (printf format)
+map-woke-up	dshell	0x41B6	125	a1c37a915a0c16fdec30d645e58877dbcf8df90c685e2b3c9bfecf6ef1f02338	text	Greg's narration on the map after waking from sleep
+map-mayor-alert	dshell	0x4234	98	9f11c40247130e4c3e1ae2b294b31865d102f8bf36942acec056125d98c1cac6	text	narration on the map when the mayor declares the general alert
+map-very-tired	dshell	0x4297	50	4a4e197dace716de402b9472211fe790a6f0c3feddbc75fe21cc19acb29c1ab7	text	Greg's second fatigue warning on the map
+map-bit-tired	dshell	0x42CA	35	f79bc63d17220411c547b556316cdb3e98f98f9e5e4663cd8c427345b4160269	text	Greg's first fatigue warning on the map
+diskreq-insert-disk	dshell	0x4F4	19	5213d745c480dcaf6b65ed961a230fa8a8d3588c695f17da02e5a0129ef7eaef	text	disk requester first line: asks for a disk to be put in the drive
+diskreq-reel	dshell	0x508	7	f4bd7400afb9fb9ed6616f4383608b21225cfe715115d0bf260e3f76be0c1674	text	disk requester second line naming a game disk by its reel number (printf format)
+diskreq-abort-hint	dshell	0x510	36	bca38c34fd312f0719886d8a491a653673f12b4f7336222544255c74c7622cb8	text	disk requester last line: how to abort the request
+diskreq-protected-disk	dshell	0x66A	9	9fca0975eb3a50a01811c1365a864b9cf78104b53f989de1f676187948f800da	text	write-protect requester first line, above the volume name
+diskreq-protected	dshell	0x674	19	192aa40bf4701447e01a4efd6978fd8e4b18f14ee85d0aed4d6a8f519816fb1a	text	write-protect requester line below the volume name
+diskreq-unprotect	dshell	0x688	27	067e0b6f3ab3a52cc8ad98c3b8432eaf40842eb75d2fcc2bcddc7d3d5e3b50bf	text	write-protect requester line telling the player to clear the tab and insert the disk again
+diskreq-io-error	dshell	0x783	35	2a56915d5f80cf7d4f86f22e0c7387a07e36bbcdb6bb1bc82ce46ad1997a90e0	text	requester headline after a file read or write failed for good
+diskreq-fatal-line	dshell	0x7A7	23	3f2a5af03397f94377b1f044abbfa18b6ccc1fe796a2a0e56b29cc23c315c051	text	requester line when a game file cannot be read (the game stops)
+diskreq-press-button	dshell	0x7BF	25	13ee834f2d7cba8ba15c642602f130506232ef5eeeed7c51da5d7318be3af55e	text	requester line asking for the fire button after a save-disk error
+sequence-move-copyright	dshell	0x2679C	36	701df6ac0c3cde1f43ce968e39bd91f50f93f685a3a2b74478fb4bce32f4da44	text	MovE animation system version and copyright credit line, kept in the program data
+fire-text-lost	dshell	0xBEA8	89	213017d7d1b17f33289bd22678c53c589240786e2cc21b86ae7b7cdb0b25c8b2	text	narration shown in a message box when the fire game is lost and Greg Bradley blacks out
+view-msg-no-bitmaps	dshell	0x1D1A4	33	e75dc530d4503db4b60a4151a840a08484ddd7bbbbf8122b6993766017f9a253	text	error message when the two bitmaps of the animation player cannot be allocated
+view-msg-no-views	dshell	0x1D1C6	27	e075f98be5a94344d9ae4990aa5abd17c9d43220d686ffc6ea49d2d88a6a40d8	text	error message when the animation Views cannot be opened
+view-msg-no-rastport	dshell	0x1D1E2	30	dff37b4fd7b55eba44fda583edd21d809dfd574ba363aaf9487c32011ed3a3c6	text	error message when the RastPort of the animation player cannot be opened
+locdata-distances	dshell	0x222E4	741	5a20087d160f73e9f4335dc672be386d0e341b8b91fd3f51615fedf6b9104af4	table	travel time in 5-minute units between every pair of town map places, upper triangle of a 39 by 39 matrix
+locdata-maploc-names	dshell	0x51DE	590	f3f296ae620dca93706eff8c4a81ed8c29f4d98e06bf9f7a60bae8830e74cb8d	text	names of the 39 town map places shown in the location box, NUL separated, in place-number order
+locdata-maploc-00	dshell	0x2202A	14	e45c6eeeb497db0e7a85a758e3cd3d8f301a41f4d987adf32ef6097fb6e3ed8a	map	town map place 0: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-01	dshell	0x2203C	14	d481f3750eca71284013eedc892d6892794c249460f8639597e28054d493036a	map	town map place 1: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-02	dshell	0x2204E	14	35190722a7ab3ebdc249bc8ba3d9d6745a3db145c1e485bb38b87f8c892f2b57	map	town map place 2: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-03	dshell	0x22060	14	9f0f18e15622d458e4a952726f20d7f5ce00160902eacdaf00b996df37ed7f65	map	town map place 3: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-04	dshell	0x22072	14	8f2886809ff8db4abfbed3ad696a3429e95bee8a923ec6a79acb80084aece7b0	map	town map place 4: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-05	dshell	0x22084	14	203980ec2dc20cab12c001639b8e86a0ca346432a5c48f8d3cd1c98dbb3f24d2	map	town map place 5: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-06	dshell	0x22096	14	8e074d6bde431399f5056b8c746c833a68987995916d44015b4c3a0f1510909c	map	town map place 6: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-07	dshell	0x220A8	14	c4186fec99bc1012de873b5e887515d3deb1f9b3be363ebea24188f2deeb604c	map	town map place 7: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-08	dshell	0x220BA	14	59653a9ae5a3bd83fe3d0c45bfd32179cca4cc50d189b50735aeeac47d7460bd	map	town map place 8: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-09	dshell	0x220CC	14	59653a9ae5a3bd83fe3d0c45bfd32179cca4cc50d189b50735aeeac47d7460bd	map	town map place 9: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-10	dshell	0x220DE	14	59653a9ae5a3bd83fe3d0c45bfd32179cca4cc50d189b50735aeeac47d7460bd	map	town map place 10: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-11	dshell	0x220F0	14	843e82d2df6acfd600311b69c1749cf3db6712a5e244bd41c8d77b76aea028dd	map	town map place 11: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-12	dshell	0x22102	14	ed8773de732b9ec88264cdbef179cc9ee01087a6aec5eae1c88d7aa39c9606d7	map	town map place 12: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-13	dshell	0x22114	14	967e07286cf112fc2de3b3d76ac8f68089056f4b97550a029e026b12ee7d587a	map	town map place 13: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-14	dshell	0x22126	14	01159c021d3fd509f8d4519bff888dae19c41c60ba60ddc671e701cd91154aa2	map	town map place 14: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-15	dshell	0x22138	14	1eada2a4aedba6bb57a56241c1b69ecf8cc3c806d7a46ad87e9fb4017b93c3df	map	town map place 15: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-16	dshell	0x2214A	14	7dcb3f9e1fe2157b11a9443770510f13c21b3f521262e563db00af3c1c235267	map	town map place 16: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-17	dshell	0x2215C	14	096ced077022cce96f23dfca45f2ee31f144b2490291c31b4b09df5661e6f418	map	town map place 17: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-18	dshell	0x2216E	14	847c663a6bc7ea3fec6a8a12ecd3b562dfa12ca10603ea54cbb8f89daca01727	map	town map place 18: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-19	dshell	0x22180	14	121e3a49f74ae797d76a3dce4edae58e1fdadd2c418fb9d1c7fc37d64f5b0a6e	map	town map place 19: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-20	dshell	0x22192	14	12a6f52d9ca7b1bd24e5cd1862ff231502d733b0a6b7284007b1b964ae3f0a3c	map	town map place 20: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-21	dshell	0x221A4	14	23d3b240a04a3b8d953a2911cd92b499e09459de75960c09953857777bbb072e	map	town map place 21: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-22	dshell	0x221B6	14	7fc7abdc62e594922fb9fd1e5067c19daab88c9751396f9cf7c90492c47c271a	map	town map place 22: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-23	dshell	0x221C8	14	24f0b21964b0771b11677e2aae26dfdf59d4a3b03bcc1bc8b93a70ed9b3a2ec5	map	town map place 23: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-24	dshell	0x221DA	14	e575cffabfdaad6a905efe48ba33095b778a238cbac376f5a50860a50a4cbd6b	map	town map place 24: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-25	dshell	0x221EC	14	ee19d8a9edb7d1761fe8a4bc0abdb75d03ff5b7d9f159648829eea9125ad0be4	map	town map place 25: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-26	dshell	0x221FE	14	eab53c0353c68c2c9d7ea171de0881a93163a509e99afbfa39db2b7c7b03399f	map	town map place 26: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-27	dshell	0x22210	14	5464dc94cd25d04270c4a507343ddea8554366ea0de633e7f112118e160919d2	map	town map place 27: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-28	dshell	0x22222	14	9b9792d18c6ebfe834e4618fca129d0fb88b49a3464ed1bd8a75007838a6fde5	map	town map place 28: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-29	dshell	0x22234	14	afc2b94b72529b98bafb92aa6b242e1069c4b619b59b20b7669f27a970b0fd8f	map	town map place 29: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-30	dshell	0x22246	14	25b4036a43d88415ba1c68cfc14d4812294617c539ccd9cea13e54de0e85702a	map	town map place 30: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-31	dshell	0x22258	14	83b35a97ff9b085a92a3aeec4365914ab23c123816bbda9836876d0cd473cae8	map	town map place 31: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-32	dshell	0x2226A	14	658e5c6d6ed4da34bdf07bca410b423fcbd73b086de84aaf06ea6619d0d26e79	map	town map place 32: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-33	dshell	0x2227C	14	7d7d652e759ad0644728931173531745be721c5d1592bab50a71b76ae1dba480	map	town map place 33: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-34	dshell	0x2228E	14	2eadc60bf25fb9068ec741022f16ab35f5850ce5c9c898794fee033a2cdbf04d	map	town map place 34: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-35	dshell	0x222A0	14	6dd57a7aca43d1106a437ce30bdd56e67d81e9b98c686217ce2fe6216030db27	map	town map place 35: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-36	dshell	0x222B2	14	80de05aecf3060249c5bc6fbdc402461ccfa90637f87a63375461dcffda453c5	map	town map place 36: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-37	dshell	0x222C4	14	00a1f75cd697a26bd3a536f3aeb748f14577f74984e0113de2c9a5b14ef37ef9	map	town map place 37: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+locdata-maploc-38	dshell	0x222D6	14	f2dd827766194a1916cecd4042a9cf00d1ad0173741f9f53954e9c500be3142b	map	town map place 38: hot rectangle, backdrop, box icon letter, opening hours and flags (MapLocs entry without its name pointer)
+fire-site-x	dshell	0x2316A	16	528c7b2a842273928110a3a2794bf088526c2d760eb5a2eeadf2872892c336d8	level	screen x of each of the 8 fire sites on the burning building
+fire-site-y	dshell	0x2317A	16	0fe2568f4fee343fac9a632e39011c2c2cbf5bc3fa916c4d9bff7d342469b7e4	level	screen y of each of the 8 fire sites on the burning building
+fire-site-max	dshell	0x2318A	16	1e420adf3ae9edc0c97b0e44a9c6af8b60a7636d8750fb2e2f97ebf8119eb839	level	largest fire size each of the 8 fire sites on the burning building can reach
+tanks-unused-24dca	dshell	0x24E22	56	b5a9134c6484cc32ae565328e189cf157e564895cc7fde43c63da69cc22f8d98	table	28 words after the crater tables that no code reads; the values look like screen x and y positions, probably left over from an earlier layout
+tanks-start-dir	dshell	0x24D98	32	ed8819f6c6150068c4f82332b721dbb7d004e5e298ce4ae1efd260209bab51d3	level	war game tanks: facing of each of the four tanks at battle start, one row per ant approach direction
+tanks-start-y	dshell	0x24D78	32	0901df77a55d3ed9a5d3f1061dd895c95da73fff13311a7d7670868100eb2f57	level	war game tanks: start y of each of the four tanks relative to the start screen, one row per ant approach direction
+tanks-start-x	dshell	0x24D58	32	e815e3d1a75a72008fdcb865689f6e9c65c3aaa37128177bb62e82f20f247d5f	level	war game tanks: start x of each of the four tanks relative to the start screen, one row per ant approach direction
+newnem10-font	newnem10	0x8E	1232	b854aaa5b17b0c381825508e2e66c3a71bcf3eeb1067936c3414656751e5d71a	font	newnem 10-pixel disk font: glyph bitmaps (10 rows of 40 bytes) and CharLoc, CharSpace and CharKern tables for chars $1C-$82 plus the default glyph
+newnem7-font	newnem7	0x8E	1112	8ea0b8d7b4de8531b3e994451aed1dcf8b26944b9396baf75dc0f6bf6e26f4c6	font	newnem 7-pixel disk font: glyph bitmaps (7 rows of 40 bytes) and CharLoc, CharSpace and CharKern tables for chars $1C-$82 plus the default glyph
+sonix-banner	dshell	0x100FA	102	c04619175108caf17bac554bf765215a41f12611ed5d85cff66b21927d84581d	text	Sonix 2.0b driver credits: copyright and version text in sonix.asm
+disk1-ANI	disk1:ANI	0	54955	5dd5b36be844e909a48f95e2c410164b6a50faf12d2d4707406a3a03eca93e99	other	NewDos archive: town map animations (map.c)
+disk1-INSTS	disk1:INSTS	0	98102	34c941a67ed957cfcc3505ab872240d18bce519849591ab37753527d10701ef7	music	Sonix instrument archive (music.c)
+disk1-OPEN	disk1:OPEN	0	105328	02b6b72dea053b664d3b93569bd9e2651dc78303dd3bb3d525c59909bf022444	other	NewDos archive: MovE and Smash files of the opening and the endings
+disk1-SCORES	disk1:SCORES	0	11558	7a9d017a9feb2e3e1b0e0b6410049a2632d6c8db34b1993f11a80a15794e3e6a	music	Sonix score archive (music.c)
+disk1-UNDER	disk1:UNDER	0	88977	3b841030772999096d0cde97e0b77f6e85eed21c0433d22307584445d1e2c3a4	other	NewDos archive: underground maze tile maps and graphics (maze.c)
+disk1-HD_INSTALL	disk1:HD_INSTALL	0	747	b9e54cea21f69d4b64c7217ba3daeb9772749bf5c073dab5467d5d65d21221bf	text	Cinemaware hard disk install script (runs gethd)
+disk1-c-Assign	disk1:c/Assign	0	3008	70da7bed8c4de31ce234c524647f25c4efcbe6a403162f6ed0637f126b15868a	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-If	disk1:c/If	0	2536	095373c52da95afde72a50847704db8d7bd20e5994a66aecc2d9ebe5c7df7671	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-Mount	disk1:c/Mount	0	5432	e46794d4b79f88297317c606057bade7a86294788e006340041fab06368147f2	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-CD	disk1:c/CD	0	1756	d5098ab40edfd80dac826e0be3bcd1bd4875f53c9ba67ae216fadcaf8e9a8250	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-Copy	disk1:c/Copy	0	9868	8fc44b128484ba54dc6ed72e1eaad1a3cbdce18ffdb95f0f152f9b988ca152aa	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-EndIf	disk1:c/EndIf	0	40	b9ea65c345c9a22dbfad35ce3b00b2bc3a2be387a43918af2bc7fd22dd6999cf	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-Echo	disk1:c/Echo	0	984	5aec661fe380b4cc47e18f382dd6366fc4d60be6e96638fbb64416b731d10484	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-fonts-newnem.font	disk1:fonts/newnem.font	0	524	90152a40d3a17b53baf0c70eb72292a6909d87e3e2afb94f68aad39a0202a47b	font	contents file of the game's font (the 7 and 10 point sizes)
+disk1-devs-mountlist	disk1:devs/mountlist	0	297	d281fc2a763ac1b768461b6f17d3379ff059180e4966bdd3a21a2945eecb12c9	text	Cinemaware mountlist: the DES4: ramdrive entry
+disk1-devs-ramdrive.device	disk1:devs/ramdrive.device	0	2128	e167cd7f2eb5f059154855fc9382a774df05cd8965ce2e00177d11c50485b2a5	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-l-Disk-Validator	disk1:l/Disk-Validator	0	1848	d5e7f814a99b0e01c5a51ed5c991f82cb239927e5672d5a207717f55e8dd94c5	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-libs-diskfont.library	disk1:libs/diskfont.library	0	3968	f0fb93312ac5d19fa9d62f679bdbba87660576bd5b4cb0e0dc7c10da2caea656	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-s-startup-sequence	disk1:s/startup-sequence	0	186	a1b8233372440b6241d64c9fccf0b0cb4d0830734f93b43ae8d1d1d3e5628f12	text	Cinemaware startup-sequence: banner, DES4:, copies, runs dshell
+disk1-s-s-s	disk1:s/s-s	0	230	cbc9e1ddafbda0baf95fa4857b94c66cb700e7fa5cbc27b21c1d2d70c4d345de	text	Cinemaware alternative start-up script (mounts DES4:)
+disk1-sfx-o.rff	disk1:sfx/o.rff	0	32	8bb54b7046cde732a3cc8b422a452569f47f59ec5496ccf5bcab7455c81ec1f9	music	Sonix instrument header of the title music voice o
+disk1-sfx-compair	disk1:sfx/compair	0	4616	fcc9ed65357c81f730f3e4d8804fdb0aa68b3ba649f46b1615cdafc849ba8305	audio	IFF 8SVX sound effect compair
+disk1-sfx-exp	disk1:sfx/exp	0	8434	0942ce2eeebaf6b0355ebcb7c8147bd2de02956b48daaa401898455b59d3a92d	audio	IFF 8SVX sound effect exp
+disk1-sfx-click	disk1:sfx/click	0	840	a805aaa3651504917af701f0021f077b7b540caf40987d347ae95430581a1837	audio	IFF 8SVX sound effect click
+disk1-sfx-met	disk1:sfx/met	0	10280	d1bc6512b957002a9c617ffbf0bbd21c51de61309da7151b15e6e255699196f4	audio	IFF 8SVX sound effect met
+disk1-sfx-voice1	disk1:sfx/voice1	0	79056	e8ae680ef622e0470a80e0fcff850b9e903a269d2241e799ba34323b8a953289	audio	IFF 8SVX sound effect voice1
+disk1-sfx-o.ss	disk1:sfx/o.ss	0	5666	0655d6b4a589ca639b0a4c7c25f79026527f7afc5aa3d34003c4d58ef41852f8	music	Sonix sampled sound of the title music voice o
+disk1-l-Ram-Handler	disk1:l/Ram-Handler	0	6464	f3ee3526520c770d9631b7cdd26406656218a48a1f05e00aaf067f3d321538fd	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-HDesert	disk1:HDesert	0	206	a4dc651c3ce0dc0cd9f7dcab97b9f61fc6c8fd4d0ffd7aef6e759656bb409776	text	Cinemaware hard disk start script (runs sethd)
+disk1-c-mkdir	disk1:c/mkdir	0	768	2467ee4db1c121c96f5b3438dc97c1b75ddaf1630c8a11a843d635d13391ecf7	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-exec	disk1:c/exec	0	4712	83ead51f8b381734860b82c6c7d4e1fa72220f82363ed2ace49618a5f7d5d972	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-c-EndCLI	disk1:c/EndCLI	0	696	642198ff18c68943f3a7b80b2360b5ab9df85d738b0c3dec12462473929583a0	other	Commodore AmigaDOS 1.3 file, taken from your disk
+disk1-bootblock	disk1	0xc	37	142f6660a31f6eae1e8bada8f4e3cb72a7623fe32f0ebfe76ec789e210f16a9f	other	Commodore AmigaDOS 1.x bootblock code (written by Install), taken from your disk
+residue-disk1-0202b9	disk1	0x202b9	327	38a8a29922f597f92859d5906f5f5ef5c9b7210351bd42987334d01dccc905f2	other	residue: slack after the end of 'UNDER' in block 257
+residue-disk1-00d7e8	disk1	0xd7e8	24	2119004408dacaa846638803cace3df58d76c4c29a5dbe89217cb56791327def	other	residue: slack after the end of 'c/gethd' in block 107
+residue-disk1-0ad26c	disk1	0xad26c	404	509742959921c3d623ccac03e70ca508ceb806cd2d88887b1404891cd54305fc	other	residue: slack after the end of 'c/wait1' in block 1385
+residue-disk1-0abc6c	disk1	0xabc6c	404	8ebacf310642c56ee210ad6086feb18ce2a4c5c9e0569b5aa7111e893ae51561	other	residue: slack after the end of 'c/wait2' in block 1374
+residue-disk1-0cfe58	disk1	0xcfe58	424	b6704a549f40223c46406596eac52d38d964a16ba644c05ac705817bb1e7ad5c	other	residue: slack after the end of 'c/Mount' in block 1663
+residue-disk1-00ef58	disk1	0xef58	168	f51cec898350e476426d28883cf5200f897c03a8acb950e466e9eed6be0e102c	other	residue: slack after the end of 'c/exec' in block 119
+residue-disk1-0d2e68	disk1	0xd2e68	408	7c38d9ccacd16dc163d1c8e5218107aa7922c1abedad7b1520180047d1aecec1	other	residue: slack after the end of 'c/Assign' in block 1687
+residue-disk1-0ad0e8	disk1	0xad0e8	280	a5c2049695bcc32c4b1fabd9e1f069e22b7dc5a14373eff77495a08a9853aae7	other	residue: slack after the end of 'c/EndCLI' in block 1384
+residue-disk1-0ce020	disk1	0xce020	480	534aa33848afdde4af157346bf4132f77ed097bf54646e7fd325289eba203387	other	residue: slack after the end of 'c/Echo' in block 1648
+residue-disk1-0aa4f8	disk1	0xaa4f8	264	ef6fe5ff9a3fd2b4b27523b571444eef28cb221e1e893248a6c141a9621e6e44	other	residue: slack after the end of 'c/execute' in block 1362
+residue-disk1-0cd484	disk1	0xcd484	380	be8518db7a65b00517957b64ad46a679519ff75af6d5494dfb90836066db8d9e	other	residue: slack after the end of 'c/Copy' in block 1642
+residue-disk1-0d053c	disk1	0xd053c	196	d76c34d5eedbca09b9c385dc15f9d22ec7c8ca87002e424d319d31cb1806b038	other	residue: slack after the end of 'c/CD' in block 1666
+residue-disk1-081e40	disk1	0x81e40	448	46a4a6aa53c491f6f0b383d2f48d2d1824ee508401de0ac7da8c1af35de52f45	other	residue: slack after the end of 'c/EndIf' in block 1039
+residue-disk1-0d1478	disk1	0xd1478	392	c3428a9c715786ecda870731f40d7450efdb50e38d6ffbc81a50d28ef37ba603	other	residue: slack after the end of 'c/If' in block 1674
+residue-disk1-011b30	disk1	0x11b30	208	657b0c5ab9f01c1c67b1eaa8987903e26caf58f973c55f0ea6546b1d7c7ee596	other	residue: slack after the end of 'c/mkdir' in block 141
+residue-disk1-01062c	disk1	0x1062c	468	aeda77d9871221f54049bd8627c6d07fd20fa9bf45a887d8b7986a6fe118328e	other	residue: slack after the end of 'c/sethd' in block 131
+residue-disk1-06f943	disk1	0x6f943	189	63dbea7d10264c68835027684c47261de39257afc74482222446b5bda4279d6b	other	residue: slack after the end of 'ANI' in block 892
+residue-disk1-038366	disk1	0x38366	154	63c50f17214ae4eb070134571db7a56f09d7923ec2cfd8f029038185b2ae6426	other	residue: slack after the end of 'SCORES' in block 449
+residue-disk1-0caf98	disk1	0xcaf98	104	291d7bc7faaac0ad400617a1ca372cb7073e75592fe7613f61b19ed9a936ac08	other	residue: slack after the end of 'l/Disk-Validator' in block 1623
+residue-disk1-0a2e90	disk1	0xa2e90	368	41394a64467c41ea17aea10cb8757b32a05282a66079a103331a299ce3ecab1e	other	residue: slack after the end of 'l/Ram-Handler' in block 1303
+residue-disk1-03adb0	disk1	0x3adb0	80	5512506396acb88b9129a0924a3a80103f905d3f32d76b0709f3b8ef22f4fbf5	other	residue: slack after the end of 'OPEN' in block 470
+residue-disk1-0ca4c8	disk1	0xca4c8	312	d4bde2506b34b70a8ca1369730fb76ad656066b24a5ac1422bf43ffec9e40459	other	residue: slack after the end of 'devs/ramdrive.device' in block 1618
+residue-disk1-0856fe	disk1	0x856fe	258	e46cb6d28dfaa8492512f6f35e823d211d86528fb1bbb950f5e3b06cb9994e5b	other	residue: slack after the end of 's/s-s' in block 1067
+residue-disk1-0852d2	disk1	0x852d2	302	65548e90332bcab135579c8dd0e77956e5acc4dba417bad7edc5ec863e1c0893	other	residue: slack after the end of 's/startup-sequence' in block 1065
+residue-disk1-010d24	disk1	0x10d24	220	d5ccbfbc7bbd14648c8a7b5f9fb430eb94aa82c0b13a7e5871ba16faf0f0fccc	other	residue: slack after the end of 'dshell' in block 134
+residue-disk1-089ee6	disk1	0x89ee6	282	2a882feeb5b49d73661ad1a4272c3b3550af9063d235e2c174fa23c408d0d169	other	residue: slack after the end of 'HDesert' in block 1103
+residue-disk1-0cc83c	disk1	0xcc83c	452	a57d251855f04b70d761e93710b8c1acfeaf3405ac4841b36c4bd2db5f68f7d1	other	residue: slack after the end of 'fonts/newnem.font' in block 1636
+residue-disk1-0cc7d4	disk1	0xcc7d4	44	39d7e7c3ca6eb0f5f1141c296208b256bae1846f27418449bf43d78938b9c580	other	residue: slack after the end of 'fonts/newnem/10' in block 1635
+residue-disk1-0cc35c	disk1	0xcc35c	164	91b103a7936e9963ec9d1ef92afb47bdd79e6d2faacebcd718b6ae39b71d7c1f	other	residue: slack after the end of 'fonts/newnem/7' in block 1633
+residue-disk1-0ae826	disk1	0xae826	474	5f8814be6c957175719328b70542a0e8e9c0b0612793c3e01595008be53674c5	other	residue: slack after the end of 'INSTS' in block 1396
+residue-disk1-0c8e58	disk1	0xc8e58	424	5ed140b5c36bf6e42cdf09f0e5e10f56bd5bac1ddf9d40bf6b6c6e7ae7a3df45	other	residue: slack after the end of 'libs/diskfont.library' in block 1607
+residue-disk1-0c3e38	disk1	0xc3e38	456	06c812210dcc98637969fb557b51bc410547ebf5812dda207860599950c57f54	other	residue: slack after the end of 'sfx/met' in block 1567
+residue-disk1-0c7178	disk1	0xc7178	136	2b84643a56324d333e9b57cadac29cdfbfff2d76aebc96d32202d415e0b0960f	other	residue: slack after the end of 'sfx/click' in block 1592
+residue-disk1-0c6aa2	disk1	0xc6aa2	350	f3bedfb70a8a10030c86d2abe41a2acaa94b620d1462459a111f86e0d75d45e4	other	residue: slack after the end of 'sfx/exp' in block 1589
+residue-disk1-0c92f8	disk1	0xc92f8	264	f79255dc938c4c79f90fd509635d8d326884f0babdd7a1914b42b9830d4651b7	other	residue: slack after the end of 'sfx/compair' in block 1609
+residue-disk1-089d1b	disk1	0x89d1b	229	03a6cf99fceefda9394cbf2341e0f4146a90df758835913b10819c5417230a66	other	residue: slack after the end of 'HD_INSTALL' in block 1102
+disk2-sfx-donkey	disk2:sfx/donkey	0	7272	a7f58e170e5215479ea96da776e8e405936d5ab4324bdbbd58c816cbd5723ca8	audio	IFF 8SVX sound effect donkey
+disk2-rs	disk2:rs	0	40106	4dfba4874ad69a19ec989e05a119969d2bf75407ae07a8894911b6fad349bd86	audio	IFF 8SVX radio song samples (songsel.c)
+disk2-desert.dat	disk2:desert.dat	0	125070	e3eba06c608f3222f89674b763ee5212bd8b042c6e6a1b28201827edeb2dab8b	text	scene database: story text and branches (dbload.c)
+disk2-PEOPLE	disk2:PEOPLE	0	254529	a6f8a0014a9bdcb8a7676d8d933ecb9d006e7868371dd3d4b249a6aea0831900	other	NewDos archive: people pictures and talk animations
+disk2-BACKS	disk2:BACKS	0	388436	c8b4ac516488ffd2a8125595d0e37b50c5f6e9c2a0c36cb0336ea4d2fdb0445f	other	NewDos archive: location backdrops
+disk2-phone.dat	disk2:phone.dat	0	15307	fde1f527f1d258e41b81bc78b99d837306cf0e34d18e5155557c74d706933fd6	text	phone call script (phone.c)
+disk2-sfx-screeeems	disk2:sfx/screeeems	0	6752	c5f9df9d5c0152468fcd4030a02dbd53c370a7d4a045370763a2cb102464a09b	audio	IFF 8SVX sound effect screeeems
+residue-disk2-03f5f4	disk2	0x3f5f4	12	eb6ddecb87c20ab872d9bdf4793c16d1ac397cbd3d3eb220fd8919b2ba8212b6	other	residue: slack after the end of 'BACKS' in block 506
+residue-disk2-03dacb	disk2	0x3dacb	309	661dd8cc0ff4db5e7e039ba7866e64194b9c559d87b45c57136dfe57f37166b2	other	residue: slack after the end of 'phone.dat' in block 493
+residue-disk2-00caa6	disk2	0xcaa6	346	ccd0f9dc3df021726530c188af95e2b57e063e1f7ebe41e98fa61a516fc70a1e	other	residue: slack after the end of 'desert.dat' in block 101
+residue-disk2-030872	disk2	0x30872	398	4f51f3eccda7ae5819838a03be798149d61b703516ce68734195bc68e8121063	other	residue: slack after the end of 'rs' in block 388
+residue-disk2-0a8d31	disk2	0xa8d31	207	e0a25b2b124d4a8b1f68420a0d4f656f93be5209fddd8207a14ca99a9e6cbe81	other	residue: slack after the end of 'PEOPLE' in block 1350
+residue-disk2-038dd0	disk2	0x38dd0	48	2e83387150373d7bfcb5934cf7e33f50a27794a443b4a5f2dfd5615d9daa869e	other	residue: slack after the end of 'sfx/donkey' in block 454
+residue-disk2-03b5b0	disk2	0x3b5b0	80	21b5bfdd04a7b9c201525f9162f11113ab4df1b77c52463eedea9ac52fee1aa4	other	residue: slack after the end of 'sfx/screeeems' in block 474
+residue-disk2-02ec00	disk2	0x2ec00	512	7fd442af04cfa4e65569c25489dac0647b9b08267e0653d495e7881844170bd8	other	residue: block 374: unallocated block with nonzero contents
+residue-disk2-030c00	disk2	0x30c00	512	8759ac86f92dbf42f88c53ec99ae549c80fcf4978bf44325797e9014e1b70881	other	residue: block 390: unallocated block with nonzero contents
+residue-disk2-030e00	disk2	0x30e00	512	7771a7d80133dc452d987d50a3e0932789fe461271b74e43779c1c19dfcb9aec	other	residue: block 391: unallocated block with nonzero contents
+residue-disk2-031000	disk2	0x31000	512	9d94d288d7ebe916938015d94978ed545ee1142b3ebd341de5d0270f017b9396	other	residue: block 392: unallocated block with nonzero contents
+residue-disk2-031200	disk2	0x31200	512	9ab00542f2f0512712626741f765316019bb04ecc78b56633aeda22955a70a0a	other	residue: block 393: unallocated block with nonzero contents
+residue-disk2-031400	disk2	0x31400	512	ad5562b257dcec140f6c84812b269da3fc03ebe2e8eb7480b1c3eac5b0a06633	other	residue: block 394: unallocated block with nonzero contents
+residue-disk2-031600	disk2	0x31600	512	d76cc527161b5af8f623638f18ef73b426169c16d2e9cada078ef7cabbf891ee	other	residue: block 395: unallocated block with nonzero contents
+disk3-BACKS1	disk3:BACKS1	0	199461	33deccd9aedfe51d60dc21199a2ef311a9a6e92880e6c01afa021e08b253b687	other	NewDos archive: location backdrops (disk 3)
+disk3-BIGANT	disk3:BIGANT	0	95025	71ada9be3e5c369a340f7d24c5b4edab8c755e8ef6cf96b0d7cb593c6b567c1b	other	NewDos archive: giant ant action game graphics (bigant.c)
+disk3-CHICK	disk3:CHICK	0	42519	630e59485347f5a4a671548bfbc0456d8e55cba362edbfea0fbe3cc4afe4ab30	other	NewDos archive: chicken run car game graphics (car.c)
+disk3-FIGHT	disk3:FIGHT	0	42740	0409c9f799772628ef48a99b225f0ad6d9f6c5837d7ae3afa2c4837d8216acea	other	NewDos archive: knife duel graphics (fight.c)
+disk3-FIRE	disk3:FIRE	0	30401	8029f291824c7bd615feb34071f7507056e73f2ce042ae7bac8bac3f480361f0	other	NewDos archive: fire action game graphics (fire.c)
+disk3-HOSP	disk3:HOSP	0	60349	4a41c842d214d18e7afecdb8365522c2d755bdd307ff42bde0078a6526655294	other	NewDos archive: hospital escape graphics (hosp.c)
+disk3-WANI	disk3:WANI	0	183016	3dd875af5de42f8068cb17794f8725d638115bbd2ba8d000d90056e503758f3b	other	NewDos archive: war game animations
+disk3-sfx-ants	disk3:sfx/ants	0	12764	838de2015a0431cf559d79c6ac23b9b864562b938fa77a4d8960a109ff33e274	audio	IFF 8SVX sound effect ants
+disk3-sfx-biplane	disk3:sfx/biplane	0	12338	06b3f5436cf9c0276519fdd0e0d85ee9ba04629a0d17a44294a4409b5f3967cb	audio	IFF 8SVX sound effect biplane
+disk3-sfx-carcrash	disk3:sfx/carcrash	0	14144	efeb5b05f0e4bcb5398d07c0976e7be54bf9723160f1915e64d89cd7998cb376	audio	IFF 8SVX sound effect carcrash
+disk3-sfx-compair	disk3:sfx/compair	0	4616	fcc9ed65357c81f730f3e4d8804fdb0aa68b3ba649f46b1615cdafc849ba8305	audio	IFF 8SVX sound effect compair
+disk3-sfx-dgethim	disk3:sfx/dgethim	0	5038	dedca05f22b6912aee4b0539b6bbc7d52ea208547bb347e6ad4fa28cf17ca77d	audio	IFF 8SVX sound effect dgethim
+disk3-sfx-dthatstheguy	disk3:sfx/dthatstheguy	0	8298	c36f8a8ad5587011dd31cf0f1537d61d961fc92c263c8da35bffb860d1ac51e9	audio	IFF 8SVX sound effect dthatstheguy
+disk3-sfx-elbell	disk3:sfx/elbell	0	6832	8aefee03cce2a85b5e85d70bf55d82ed5afb2d4d16529b78c33a0cf6e37f3aa0	audio	IFF 8SVX sound effect elbell
+disk3-sfx-exp	disk3:sfx/exp	0	8434	0942ce2eeebaf6b0355ebcb7c8147bd2de02956b48daaa401898455b59d3a92d	audio	IFF 8SVX sound effect exp
+disk3-sfx-fire	disk3:sfx/fire	0	14198	ed36ead8052af8b80bf0d78bf96998f6a6fb4a9d0f522312d4106b5b029a9f62	audio	IFF 8SVX sound effect fire
+disk3-sfx-gunshot	disk3:sfx/gunshot	0	5080	9d1db9f94b77de128bcd113bb8ab638fbc5a9a04f0bd5c38b98a2b24b63dd43f	audio	IFF 8SVX sound effect gunshot
+disk3-sfx-hurt1	disk3:sfx/hurt1	0	2916	69710f32818b705437bd04558221b9e4df856da60dbc91ee3ffb5aa860035c46	audio	IFF 8SVX sound effect hurt1
+disk3-sfx-hurt2	disk3:sfx/hurt2	0	4072	ecbb8c6dc0fb3fb1e305347701a6f9658ec85125a3452681cb99c6594bd501d8	audio	IFF 8SVX sound effect hurt2
+disk3-sfx-jet	disk3:sfx/jet	0	16214	bdb9035d11ef5e8ee1626eeb03956376d2fa9d93a5cc48395269f5039213d9db	audio	IFF 8SVX sound effect jet
+disk3-sfx-screeeems	disk3:sfx/screeeems	0	11594	8a16a5034a4801b3efd76535d444c041f41779b84444964eff04e44ce71e8e50	audio	IFF 8SVX sound effect screeeems
+disk3-sfx-skid	disk3:sfx/skid	0	7720	b95e5018f536ce8148eb105447a6878a99ccf0ae33a133e75eea6a55afc50f57	audio	IFF 8SVX sound effect skid
+disk3-sfx-stab1	disk3:sfx/stab1	0	702	f3cda5fbafa422a31ba5a3f69f950e1d5251d64622a7b2d21d94a95069794fbd	audio	IFF 8SVX sound effect stab1
+disk3-sfx-stab2	disk3:sfx/stab2	0	702	908b5859d228eb7f6d0b2a3f99e7fbf92ccaad441c8903c9a7686d10fed0e60d	audio	IFF 8SVX sound effect stab2
+disk3-sfx-tank	disk3:sfx/tank	0	12234	afd18c1bb32080de729ca874d443b2e45b6be0035eec3131420d2f8305b26590	audio	IFF 8SVX sound effect tank
+disk3-sfx-tankidle	disk3:sfx/tankidle	0	1308	92902c0668fbdb3b923c9140f6ba94b2a351e29f38c1d0dd99676a674d15a084	audio	IFF 8SVX sound effect tankidle
+disk3-sfx-thatshim	disk3:sfx/thatshim	0	6170	a4f945e7be080473e04092f5ca42aae57aa2e3b1237fca5e414e7e3562399c1d	audio	IFF 8SVX sound effect thatshim
+disk3-sfx-therehegoes	disk3:sfx/therehegoes	0	8048	e6fc614c139063661961fc664f0dbd50dcbd24501ce59a2809f5e820432a1070	audio	IFF 8SVX sound effect therehegoes
+disk3-sfx-tick	disk3:sfx/tick	0	134	0e89701135b3c59bce4faefe61552c2df6c0be1958303b0033af5d39488fdcf7	audio	IFF 8SVX sound effect tick
+disk3-sfx-wooosh	disk3:sfx/wooosh	0	1442	f36e8d0d1393f8da2dcd2e96aed089e2dd830ff9509cc704070cdd947be9f4f3	audio	IFF 8SVX sound effect wooosh
+residue-disk3-05f35d	disk3	0x5f35d	163	c2504e1e781c3d184b9deb29a14bc7ebffe7ecd02f18df9409aef094285038fb	other	residue: slack after the end of 'HOSP' in block 761
+residue-disk3-0b9457	disk3	0xb9457	425	6f7bb74b08d44f0c32921f81988e15b293ba3f61b3673fcd749d8c220c109d61	other	residue: slack after the end of 'CHICK' in block 1482
+residue-disk3-0a4828	disk3	0xa4828	472	d05e171049e5b6c92f4e6ef57bca73fdf2e59fa6b1f3d37398391856e7289425	other	residue: slack after the end of 'WANI' in block 1316
+residue-disk3-0c4779	disk3	0xc4779	135	bf75b53396d847143aa10900d43bea9e193b3e430814db4adaa2bcf8ca4d513f	other	residue: slack after the end of 'BIGANT' in block 1571
+residue-disk3-07ab64	disk3	0x7ab64	156	042969c999ceda01f2d2edb868d4aae7993404c99c787823a95f90704b0bffdd	other	residue: slack after the end of 'sfx/tankidle' in block 981
+residue-disk3-07dbea	disk3	0x7dbea	22	5e943e97b3fe3f0d96b26cbfb19b6cd01cfcb88fef6f63efb168f8dbeaf22e24	other	residue: slack after the end of 'sfx/wooosh' in block 1005
+residue-disk3-07d708	disk3	0x7d708	248	0d515f5b48e8ef2202c39f4e4dcd849b526920a969eadd841a8a3d48325ce11a	other	residue: slack after the end of 'sfx/therehegoes' in block 1003
+residue-disk3-08e4e0	disk3	0x8e4e0	288	dbae250d89252d79e645c606779b736bbf9e56992ba715012d2813782590fbdb	other	residue: slack after the end of 'sfx/gunshot' in block 1138
+residue-disk3-08e9f4	disk3	0x8e9f4	12	5010bbaad6731aed0420a690e2d0edbebf760360eed5f745233faa86abd0b668	other	residue: slack after the end of 'sfx/hurt1' in block 1140
+residue-disk3-094a1a	disk3	0x94a1a	486	ed1c2793a72132a80a0bcffec28b49ab0474f1f92ff4c081975f6c829c895bef	other	residue: slack after the end of 'sfx/dthatstheguy' in block 1189
+residue-disk3-08d2c0	disk3	0x8d2c0	320	7fc15591bc4b5f812ac960a0b12fbf7dfcbca05efbab3baade520756b558fd0b	other	residue: slack after the end of 'sfx/hurt2' in block 1129
+residue-disk3-0980b6	disk3	0x980b6	330	6cc878a8687f94fbebe06f0680a838b4a4a5197572b84fc421ad3869c7c10dbe	other	residue: slack after the end of 'sfx/dgethim' in block 1216
+residue-disk3-0845a8	disk3	0x845a8	88	0e68bc61f0287a7ab28cf212bcd0448205deda1ae0867bf193866771b56f5c6a	other	residue: slack after the end of 'sfx/skid' in block 1058
+residue-disk3-08223a	disk3	0x8223a	454	aadf35d5d15190489429d2d204dd9e15daddaad5f34c7fd701a0e27909fba5aa	other	residue: slack after the end of 'sfx/tank' in block 1041
+residue-disk3-0946a2	disk3	0x946a2	350	560037745d1fd943e453169378e689a8f0904c28b5ac51aa63bb0e50ffed7f7f	other	residue: slack after the end of 'sfx/exp' in block 1187
+residue-disk3-084cee	disk3	0x84cee	274	f4a6a8dffc2810cd2ebeb8caf553375a6f6f189e0fe275d6e30f8c8861ec92ab	other	residue: slack after the end of 'sfx/stab1' in block 1062
+residue-disk3-0850ee	disk3	0x850ee	274	1c1820a314cc2e40d60995f9c6dea8557db2f47f66a33b0552cd90c44deb1d54	other	residue: slack after the end of 'sfx/stab2' in block 1064
+residue-disk3-080f52	disk3	0x80f52	174	83ec6e3b9d2ed4072a8f68f7319457cdd75147086910d7ed47f7a4abb715d27e	other	residue: slack after the end of 'sfx/thatshim' in block 1031
+residue-disk3-09d2a2	disk3	0x9d2a2	350	9098d42d0eadb0312bbd9215fea18bb79dd923a34d2b49b90dc421d4d348080d	other	residue: slack after the end of 'sfx/biplane' in block 1257
+residue-disk3-09b3f8	disk3	0x9b3f8	8	dcbb832fa50312776562da9a467c43a85f0db0294b9b40d3ed60076bbb6c1d01	other	residue: slack after the end of 'sfx/carcrash' in block 1241
+residue-disk3-0998f8	disk3	0x998f8	264	48b0cce3e41f7e7c2438789847a85ba672444bc01485c35d5c40565d6719465c	other	residue: slack after the end of 'sfx/compair' in block 1228
+residue-disk3-07b69e	disk3	0x7b69e	354	4ff0e9b8367b47e3ae41616e0d301fda678cbca9c8ece7aacdb726d34f4e2531	other	residue: slack after the end of 'sfx/tick' in block 987
+residue-disk3-09f864	disk3	0x9f864	412	0593092ff931bb0c6f2d7cc4eb081fd95974a90db112a0cb039a07e3b94a4a80	other	residue: slack after the end of 'sfx/ants' in block 1276
+residue-disk3-08a886	disk3	0x8a886	378	21d1eb80accb06161d4287f53c1dd1cab409e1bd44078a0420f6ee2ff35e81f3	other	residue: slack after the end of 'sfx/jet' in block 1108
+residue-disk3-087f8a	disk3	0x87f8a	118	780b10f38257af4b0da5d9ed87f30367b0ce1b9d164b7f2346cd67f9ef89a618	other	residue: slack after the end of 'sfx/screeeems' in block 1087
+residue-disk3-08fc46	disk3	0x8fc46	442	701ee856104cd0d062bf2d3bc16a9257fac01b8833d2fd07c7006593ea5b1ee2	other	residue: slack after the end of 'sfx/fire' in block 1150
+residue-disk3-0a56a9	disk3	0xa56a9	343	ef6bdec5ec5771d670a0960b936f3ab56a792acb3a8c7768af87ec4eecc76b5c	other	residue: slack after the end of 'FIRE' in block 1323
+residue-disk3-0daf7d	disk3	0xdaf7d	131	5872381a433ed9fd2f28507d8e31355cb3dfc08899e4d9e6ff33ed7a14ffb841	other	residue: slack after the end of 'BACKS1' in block 1751
+residue-disk3-0ae334	disk3	0xae334	204	762e4fbd4bc80f3ac285bf5106c1c37a5b16b3d983d6ff7aef2cabbb870eda69	other	residue: slack after the end of 'FIGHT' in block 1393
+residue-disk3-07bc00	disk3	0x7bc00	512	6b371efa3f254d0c0fbeeec264ea4501d278e0c0bc6f3045319a40dfcf5c74e7	other	residue: block 990: unallocated block with nonzero contents
+residue-disk3-07be00	disk3	0x7be00	512	c1a07dc2477f3359fcf7df39bf62b753093f25180d0ba161541e4168e0daeef5	other	residue: block 991: unallocated block with nonzero contents
+residue-disk3-07c000	disk3	0x7c000	512	85bf6185af7081e7c40e1829f1efd32e386b4853051fd64584fa136fd971cf3c	other	residue: block 992: unallocated block with nonzero contents
+residue-disk3-07c200	disk3	0x7c200	512	d7580f854bb7b6694aaa69c85cc44ff32527e362df3a4309e64b2a189ca187bb	other	residue: block 993: unallocated block with nonzero contents
+residue-disk3-07c400	disk3	0x7c400	512	6c45836c11b8f763f8e959cfd23669fc726b4512f3e4df1e781d3b765cad4d45	other	residue: block 994: unallocated block with nonzero contents
+residue-disk3-07c600	disk3	0x7c600	512	af9252a3028cacccb829c054b5258b3cc810ffb8fe399159df3c811723f91129	other	residue: block 995: unallocated block with nonzero contents
+residue-disk3-07c800	disk3	0x7c800	512	a9a8ea55310c83238a19fe4a3fc066b696f5a758dc0d6a58db69ea6633a68ec5	other	residue: block 996: unallocated block with nonzero contents
+residue-disk3-07ca00	disk3	0x7ca00	512	ad16067f9349b5b116083a1dda07541f2fed513e359cfff2d7204b9eeb2e1958	other	residue: block 997: unallocated block with nonzero contents
+residue-disk3-07cc00	disk3	0x7cc00	512	9e5c19097f96eebbb38d6a1602c640c0e75ae74b4c2ab597412597d6bf8cc10d	other	residue: block 998: unallocated block with nonzero contents
+residue-disk3-07ce00	disk3	0x7ce00	512	f238e4ac0b0c898777c47f52f82364e2fbbe3874a9b22d4653fd87bb63875d3f	other	residue: block 999: unallocated block with nonzero contents
+residue-disk3-07d000	disk3	0x7d000	512	09efa26d990d6721a20bd7b199bb12fe26ce898d33b54920507b861fa345110a	other	residue: block 1000: unallocated block with nonzero contents
+residue-disk3-07dc00	disk3	0x7dc00	512	ba97f77069acb3893dec6f249b4a9c240a494ed60a63cacd98f1b6157b040e9f	other	residue: block 1006: unallocated block with nonzero contents
+residue-disk3-07de00	disk3	0x7de00	512	b8e2898708f0e0269f05e16779bfb6cebf68b0860a935fff9c33f0ab1b9b792a	other	residue: block 1007: unallocated block with nonzero contents
+residue-disk3-07e000	disk3	0x7e000	512	b9cad1f2d2e30267e8ee872f5b63c27790dac54892024e8503d65cf79a9dbd1b	other	residue: block 1008: unallocated block with nonzero contents
+residue-disk3-07e200	disk3	0x7e200	512	bb2b02c91cdc2bbb177fcb268d8d53a7f17cbaa855f662189f19651c907e56cc	other	residue: block 1009: unallocated block with nonzero contents
+residue-disk3-07e400	disk3	0x7e400	512	ae289a4ca494750d3af529dfd9fc90d1087e88523b5707598a4e968f145a9814	other	residue: block 1010: unallocated block with nonzero contents
+residue-disk3-07e600	disk3	0x7e600	512	08ce69d7ff61a9284f6ea91d47c1fbe7bab55a966b841e719b927bf6b0948d11	other	residue: block 1011: unallocated block with nonzero contents
+music-score-farmers	dshell	0xE35C	12	4d540bd13a11290965d670a0b71a0c8a8dd41c5329d26778253c7c8dbdc5c186	text	score file name of FarmersSong (a location theme)
+music-score-fight	dshell	0xE3AA	10	aa6cb0c6f6b033120945f5bc3e0145f7bc3b678e780fdeae02bb2cd0b8283377	text	score file name of FightSong (the duel theme)
+music-score-hospital	dshell	0xE56C	13	25635f9c9075b40f5398e9eee1a7c281a444567043833edbef23c1ec90d85e55	text	score file name of HospSong
+music-inst-snare-a	dshell	0xE67F	9	9dc32cd783eb1d9e4971508e21b0e46346ad3cce5b028c6d793d137ee4d5919e	text	instrument file name, ts_Instruments[5] of the title score
+music-score-military	dshell	0xE740	13	c1393b02a649624e9e34d9c25565fbbc9ce15810f508f8472cda1260bea3716f	text	score file name of MilitarySong
+music-inst-snare-b	dshell	0xE760	9	9dc32cd783eb1d9e4971508e21b0e46346ad3cce5b028c6d793d137ee4d5919e	text	instrument file name, ts_Instruments[2] of MilitarySong
+gethd-assign-format	gethd	0x135	26	541432c4201cbabf74abc28aa47c1aca8e2abd9bf658dd84bb2fa3f5db3c80d0	text	sprintf format of the Assign command line gethd runs
+sethd-assign-format	sethd	0x10F	22	c7a4fbf45d477e014e504d2c4b7664cf1236b7658692f4621053a9e732b9e1bd	text	sprintf format of the Assign command line sethd runs
+ramdisk-copy-command	ramdisk	0x1D4	16	7ab2fb74b7738db9d76151d6b4ec3f66490c52464c15449a785ff4333403282f	text	the CLI command line ramdisk runs through Execute() to copy the copy command into the RAM disk
+music-score-elmer	dshell	0xE2E8	10	21810fb72eab6187f6d7fca55d2a42357c428dd3d39f77fca10ac9dba039e009	text	score file name of ElmerSong (the garage theme)
+music-ciaa-resource-name	dshell	0xEE56	13	15c5d20a6d20dcc83e2bb0432a2856a6355ad2eb6d6fa2e4b6e3bac0b5a1c217	text	the system resource name the driver opens for the CIA-A timer

@@ -1,0 +1,64 @@
+<title>It Came from the Desert</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;background:#000;overflow:hidden}
+/* the game is the whole page: its canvas, centred, at whole-number pixel scale */
+.stage{position:fixed;inset:0;display:grid;place-items:center;background:#000;outline:none;cursor:none}
+.stage.waiting{cursor:pointer}
+canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+.hint{position:absolute;inset:auto 0 0 0;padding:0 0 18vh;text-align:center;font:14px/1.4 ui-monospace,Menlo,monospace;color:#8a8170;letter-spacing:.08em;pointer-events:none}
+#fatal{position:absolute;left:0;right:0;bottom:0;background:#300;color:#fdd;padding:8px 12px;font:13px ui-monospace,Menlo,monospace}
+</style>
+<div class="stage waiting" id="screen" tabindex="0" aria-label="It Came from the Desert">
+  <canvas id="cv" width="384" height="272"></canvas>
+  <div class="hint" id="gate">CLICK TO START</div>
+  <div id="fatal" hidden></div>
+</div>
+<script>
+/*BUNDLE*/
+// Integer scaling: each Amiga pixel becomes exactly k x k device pixels, k as large as fits.
+(() => {
+  const cv = document.getElementById('cv'), stage = document.getElementById('screen');
+  let last = '';
+  function fit(){
+    const dpr = window.devicePixelRatio || 1;
+    const W = cv.width, H = cv.height;
+    const k = Math.max(1, Math.floor(Math.min(stage.clientWidth * dpr / W, stage.clientHeight * dpr / H)));
+    const key = W + 'x' + H + '@' + k + '/' + dpr;
+    if (key === last) return;
+    last = key;
+    cv.style.width = (W * k / dpr) + 'px';
+    cv.style.height = (H * k / dpr) + 'px';
+  }
+  new ResizeObserver(fit).observe(stage);
+  window.addEventListener('resize', fit);
+  // the game can change the display size (hw.display.setWindow) and the screen's DPI can change
+  (function watch(){ fit(); requestAnimationFrame(watch); })();
+})();
+// The first click anywhere starts the game (sound needs a click). The page stays
+// in the window (no fullscreen request); the game fills it at integer scale.
+// After that, keyboard and mouse go to the game whenever the page has focus.
+(() => {
+  const stage = document.getElementById('screen');
+  let started = false;
+  async function begin(){
+    if (started) return;
+    started = true;
+    stage.classList.remove('waiting');
+    document.getElementById('gate').hidden = true;
+    stage.focus({preventScroll: true});
+    // the original controls unless the link asks for mouse play (#mouse)
+    if (E.input) E.input.scheme = location.hash === '#mouse' ? 'mouse' : 'original';
+    await BOOT.start(document.getElementById('cv'));
+  }
+  document.addEventListener('pointerdown', begin);
+  document.addEventListener('keydown', e => { if (!started && (e.code === 'Space' || e.code === 'Enter')) { e.preventDefault(); begin(); } });
+  // any click later puts the focus back on the game (keys then reach it)
+  document.addEventListener('pointerdown', () => stage.focus({preventScroll: true}));
+})();
+</script>
